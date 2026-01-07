@@ -8,12 +8,12 @@ This system monitors shift notification emails, extracts available shifts, appli
 
 ### Key Features
 
-- **Fast Parsing**: Extracts shift data from plaintext emails using regex patterns
+- **Real-time Monitoring**: Gmail IMAP listener detects shift emails within seconds
 - **Smart Selection**: Chooses the best shift based on configurable rules (duration, location, time)
-- **Compliant Replies**: Generates professionally formatted replies matching employer requirements
+- **Auto-Reply**: Sends compliant replies via Gmail SMTP automatically
 - **Duplicate Prevention**: SQLite-based tracking prevents replying twice to the same email
 - **Dry-Run Mode**: Test the system safely without sending actual emails
-- **Comprehensive Logging**: All actions logged for audit and debugging
+- **Production Ready**: Runs as background service with systemd/cron support
 
 ---
 
@@ -49,7 +49,9 @@ shift_automation/
 │   └── reply_history.db       # SQLite database (auto-created)
 │
 ├── email_listener/
-│   └── __init__.py            # Placeholder for future email monitoring
+│   ├── __init__.py            # Email listener module
+│   ├── imap_listener.py       # Gmail IMAP listener with IDLE
+│   └── smtp_sender.py         # Gmail SMTP sender for replies
 │
 ├── samples/                   # Sample email files for testing
 │   ├── sample1.txt
@@ -453,7 +455,6 @@ Arinze
 
 - [ ] **Telegram/Discord Notifications**: Get alerts when shifts are booked
 - [ ] **Web Dashboard**: View history and manage settings via UI
-- [ ] **LLM Fallback Parser**: Handle edge cases with AI
 - [ ] **Multi-account Support**: Monitor multiple Gmail accounts
 
 ---
