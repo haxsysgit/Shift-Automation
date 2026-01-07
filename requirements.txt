@@ -1,0 +1,9 @@
+# Shift Reply Automation System - Dependencies
+# Install with: pip install -r requirements.txt
+# Or use: uv sync
+
+# Data validation and models
+pydantic>=2.0.0
+
+# Configuration file parsing
+PyYAML>=6.0
