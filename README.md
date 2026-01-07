@@ -481,7 +481,7 @@ Arinze
 
 ## License
 
-Personal use project. No redistribution without consent.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
 
