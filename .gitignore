@@ -1,0 +1,39 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+
+# Secrets and credentials
+config/config.yaml
+
+# Logs
+logs/
+*.log
+
+# Documentation (personal notes)
+docs/
+checklist.md
+production_step.md
+
+# Database
+*.db
+data/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# UV lock file (regenerated)
+uv.lock
